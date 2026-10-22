@@ -33,7 +33,8 @@
         {
           "locationAlwaysAndWhenInUsePermission": "Allow React Native Showcase to access your location."
         }
-      ]
+      ],
+      "expo-font"
     ]
   }
 }
